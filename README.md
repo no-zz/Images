@@ -1,2 +1,0 @@
-# Images
-Calibre Image Actions
